@@ -1,6 +1,6 @@
 cask "shurongo" do
-  version "0.1.0-beta.3"
-  sha256 "fefc160127a7a31e32d910484402b9859962d0aadfad888bccc5ab956e996f04"
+  version "0.1.0-beta.5"
+  sha256 "2ad977797d6bfc08d71e16e1cc7320c25b4bc28e58ad95d858d223183aa65209"
 
   url "https://github.com/ponickkhan/Shurongo/releases/download/v#{version}/Shurongo-#{version}-macOS-universal.zip"
   name "Shurongo"
