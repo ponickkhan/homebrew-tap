@@ -1,6 +1,6 @@
 cask "shurongo" do
-  version "0.1.0-beta.9"
-  sha256 "0260c57ce35d35af379935451a0d3e3a11343ca0c03ca53b86962327ceaea1f3"
+  version "0.1.1-beta.9"
+  sha256 "7a5095322818ff62701da902a1758345d73771b42fb9514f3320135d4d423c92"
 
   url "https://github.com/ponickkhan/Shurongo/releases/download/v#{version}/Shurongo-#{version}-macOS-universal.zip"
   name "Shurongo"
@@ -23,9 +23,5 @@ cask "shurongo" do
       System Settings → Privacy & Security → Open Anyway
     next to Shurongo and confirm when prompted.
     Stop if macOS reports malware or damage.
-
-    Alternatively, for a trusted copy in /Applications, this command
-    removes quarantine from Shurongo and its contents.
-      xattr -dr com.apple.quarantine /Applications/Shurongo.app
   EOS
 end
