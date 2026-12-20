@@ -1,12 +1,13 @@
 cask "shurongo" do
-  version "0.1.1-beta.12"
-  sha256 "3df0153a92bdb9c39f8c59ec807f69906e6faffe5ac04bdf8e65331d21de126f"
+  version "0.1.1-beta.13"
+  sha256 "16de3be65fa746637cb9b5af09beac569287b92e039c2a5b783558be148b999f"
 
   url "https://github.com/ponickkhan/Shurongo/releases/download/v#{version}/Shurongo-#{version}-macOS-universal.zip"
   name "Shurongo"
   desc "SSH client with SFTP, Amazon S3 and port forwarding"
   homepage "https://ponickkhan.github.io/Shurongo/"
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Shurongo.app"
