@@ -1,8 +1,8 @@
 cask "shurongo" do
-  version "0.1.1,23"
-  sha256 "39ff44883ffa03690742ae8146a0e588e160966b1821375c2f813cdab8fe1315"
+  version "0.1.1,24"
+  sha256 "902db0d8a9541d6e5ed5bbd45970d2285a3589669499f4ae82fa099ce9d6cddc"
 
-  url "https://github.com/ponickkhan/Shurongo/releases/download/v0.1.1-beta.21/Shurongo-0.1.1-beta.21-macOS-universal.zip"
+  url "https://github.com/ponickkhan/Shurongo/releases/download/v0.1.1-beta.22/Shurongo-0.1.1-beta.22-macOS-universal.zip"
   name "Shurongo"
   desc "SSH client with SFTP, Amazon S3 and port forwarding"
   homepage "https://ponickkhan.github.io/Shurongo/"
